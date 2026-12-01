@@ -1,0 +1,115 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #ffffff;
+}
+
+/* Encabezado principal */
+.hero {
+    background: linear-gradient(135deg, #198754, #20a36a);
+    color: white;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Títulos */
+h2 {
+    color: #198754;
+    font-weight: bold;
+}
+
+/* Tarjetas de servicios */
+.servicio {
+    border: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servicio:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.16);
+}
+
+.servicio h3 {
+    color: #198754;
+    font-size: 1.4rem;
+}
+
+/* Tarjeta destacada */
+.destacado {
+    border: 3px solid #ffc107 !important;
+    background-color: #fffbea;
+}
+
+/* Clase que se activa con jQuery */
+.tarjeta-activa {
+    background-color: #e8f5e9;
+    border: 2px solid #198754;
+}
+
+/* Imágenes de galería */
+.imagen-galeria {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.imagen-galeria:hover {
+    transform: scale(1.04);
+}
+
+/* Formulario */
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Botones */
+button {
+    transition: 0.3s;
+}
+
+/* Mensajes */
+#mensajeServicios,
+#respuestaFormulario {
+    border-radius: 8px;
+}
+
+/* Aviso dinámico */
+.aviso-dinamico {
+    background-color: #fff3cd;
+    border: 1px solid #ffda6a;
+    color: #664d03;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Pie de página */
+footer {
+    margin-top: 20px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .imagen-galeria {
+        height: 190px;
+    }
+}
